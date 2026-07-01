@@ -1,0 +1,55 @@
+name: wifi_scout
+description: WiFi Scout — Wi-Fi Analyzer & Router Advisor
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # Wi-Fi / network
+  wifi_scan: ^0.4.1
+  network_info_plus: ^5.0.0
+  permission_handler: ^11.3.0
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  # Local storage
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+
+  # Speed test
+  internet_speed_test: ^1.5.0
+
+  # PDF export
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  path_provider: ^2.1.3
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  riverpod_generator: ^2.4.0
+  build_runner: ^2.4.9
+  hive_generator: ^2.0.1
+  flutter_lints: ^3.0.0
+  mocktail: ^1.0.3
+
+flutter:
+  uses-material-design: true
